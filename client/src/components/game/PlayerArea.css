@@ -1,0 +1,17 @@
+/* PlayerArea — usado solo si se invoca directamente (compatibilidad) */
+.player-area {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 1.2vw, 8px);
+}
+.player-area.active.me {
+  border-color: var(--accent-pink);
+  box-shadow: 0 0 18px rgba(255,110,180,0.3);
+}
+.player-cards {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), 1fr);
+  gap: clamp(4px, 1.2vw, 7px);
+  justify-items: center;
+  width: 100%;
+}
